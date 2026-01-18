@@ -1,0 +1,236 @@
+/*registration.php - registration_confirmed.php*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #101b37 0%, #2E4365 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+}
+
+.container-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#registration-header {
+    color: #101b37;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#fill-up-registration-form-message, .confirmation-box p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Error Messages */
+.error {
+    background: #ffe6e6;
+    color: #b71c1c;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    border: 1px solid #ffcdd2;
+    text-align: left;
+}
+
+/*Form*/
+.form-columns {
+    display: flex;
+    gap: 20px;
+    text-align: left;
+}
+
+.column {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #101b37;
+}
+
+/*Input boxes*/
+.input-box {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #f4f7f9;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.input-box:focus {
+    outline: none;
+    border-color: #2E4365;
+    background-color: #fafafa;
+}
+
+/*Select role*/
+.role {
+    text-align: left;
+    margin-top: 10px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+select.input-box {
+    cursor: pointer;
+    background-color: #fff;
+}
+
+/*Registration button*/
+#registration-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #101b37;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+#registration-button:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.log-in-link {
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.log-in-link a {
+    color: #101b37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.log-in-link a:hover {
+    text-decoration: underline;
+}
+
+
+/*Media Queries */
+
+/*Desktop*/
+@media screen and (max-width: 1024px){
+    .container{
+        max-width: 600px;
+    }
+    .container-box{
+        padding: 30px;
+    }
+}
+
+
+/*Tablet*/
+@media screen and (max-width: 768px){
+    .container{
+        max-width: 90%;
+    }
+    .form-columns{
+        gap: 15px;
+    }
+    }
+
+
+/*Mobile*/
+@media screen and (max-width: 600px){
+    .form-columns{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #registration-header{
+        font-size: 1.8rem;
+
+    }
+
+    .container-box{
+        padding: 20px;
+    }
+
+    input, select{
+        font-size: 16px;
+    }
+    }
+
+
+
+
+
+
+
+
+/*registration_confirmed.php*/
+
+.confirmation-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+.confirmation-box h2 {
+    color: #101b37;
+    margin-bottom: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.confirmation-box p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-login {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #101b37;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}

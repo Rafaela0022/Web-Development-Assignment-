@@ -1,0 +1,169 @@
+
+/*Main Page - main.php*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*Navigation*/
+header {
+    background-color: #101b37; 
+    padding: 1rem 5%;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav h1 {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.nav-button .button {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.nav-button .button:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+/*Main container*/
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+#welcome-message {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #101b37;
+    margin-bottom: 40px;
+}
+
+
+.content-all {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+#img {
+    width: 50%;
+    border-radius: 8px;
+    object-fit: cover;
+    height: 300px;
+}
+
+.content-text {
+    width: 50%;
+}
+
+.content-text p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.content-text strong {
+    color: #3498db;
+}
+
+/*Map*/
+.map {
+    background-color: #ecf0f1;
+    padding: 60px 0;
+}
+
+#campus-map {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#campus-map h2 {
+    margin-bottom: 25px;
+    color: #101b37;
+    text-align: center;
+}
+
+#map {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+/*Footer*/
+footer {
+    background-color: #101b37;
+    color: white;
+    padding: 40px 0;
+    margin-top: 0;
+}
+
+.footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 10px 0;
+    opacity: 0.8;
+}
+
+.socials {
+    margin: 20px 0;
+}
+
+.socials a {
+    color: #3498db;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: white;
+}
+
+/*Mobile*/
+@media (max-width: 768px) {
+    .content-all {
+        flex-direction: column;
+    }
+    #img, .content-text {
+        width: 100%;
+    }
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+

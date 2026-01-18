@@ -1,0 +1,158 @@
+/*login.php*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #101b37 0%, #2E4365 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.container-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#login-header {
+    color: #101b37;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border-bottom: 2px solid #f4f7f9;
+    padding-bottom: 10px;
+}
+
+/*Input boxes*/
+.input-box {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    display: block;
+    font-weight: 600;
+    font-size: 18px;
+     margin-bottom: 8px;
+    color: #101b37;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #f4f7f9;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input-box input:focus {
+    outline: none;
+    border-color: #2E4365;
+}
+
+
+
+/* Login Button */
+#login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #101b37;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#login-button:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+
+
+/* Register Link */
+.register-link {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.register-link a {
+    color: #101b37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Error Message */
+.error {
+    background: #ffe6e6;
+    color: #b71c1c;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+
+/*Media Queries*/
+
+/*Desktop*/
+@media screen and (Max-width: 1024px){
+    .container{
+        max-width: 380px;
+    }
+    .container-box{
+        padding: 30px;
+    }
+}
+
+/*Tablet*/
+@media screen and (Max-width: 768px){
+    .container{
+        max-width: 350px;
+    }
+    
+}
+
+/*Mobile*/
+@media screen and (Max-width: 480px){
+    body{
+        padding: 10px;
+    }
+
+    .container-box{
+        padding: 25px 20px;
+    }
+
+    #login-header{
+        font-size: 1.7rem;
+    }
+    input{
+        font-size: 16px;
+    }
+}
